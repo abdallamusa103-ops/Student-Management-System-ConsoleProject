@@ -1,0 +1,4 @@
+Name: Musa
+Subjects: [ math : 30 , arabic : 77 ]
+Average: 53.5
+Grade: C
